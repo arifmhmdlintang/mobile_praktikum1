@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "308113168155",
+    "project_id": "pertemuan9-ac634",
+    "storage_bucket": "pertemuan9-ac634.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:308113168155:android:fa798f0eaf52541b83a5be",
+        "android_client_info": {
+          "package_name": "com.example.pertemuan_9"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDhpMuEQFKpAqGdha00nUvsMZUQwRteVBo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:308113168155:android:d350464718a2f85883a5be",
+        "android_client_info": {
+          "package_name": "com.example.tugas_praktikum_p9"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDhpMuEQFKpAqGdha00nUvsMZUQwRteVBo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
